@@ -298,7 +298,7 @@ Content-Type: application/json
   }
   ```
 
-## Task 수정(이동)
+## Task 수정
 
 ### Request Path
 
