@@ -1,1 +1,0 @@
-### [API Documentation](https://github.com/stevenkim18/ios-project-manager-server/wiki/API-Documentation)
