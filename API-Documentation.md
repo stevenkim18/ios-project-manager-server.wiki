@@ -18,7 +18,7 @@
 
 ### Request Field
 
-```swift
+```http
 GET /tasks HTTP/1.1
 Host: camp-project-manager-4.herokuapp.com
 ```
@@ -27,7 +27,7 @@ Host: camp-project-manager-4.herokuapp.com
 
 > 조회 성공
 
-```swift
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 ```
@@ -108,7 +108,7 @@ Content-Type: application/json
 
 ### Request Field
 
-```swift
+```http
 POST /tasks HTTP/1.1
 Host: camp-project-manager-4.herokuapp.com
 Content-Type: application/json
@@ -126,7 +126,7 @@ Content-Type: application/json
 
 > 생성 성공
 
-```swift
+```http
 HTTP/1.1 201 CREATED
 Content-Type: application/json
 ```
@@ -157,7 +157,7 @@ Content-Type: application/json
 
 > 생성 실패
 
-```swift
+```http
 HTTP/1.1 400 Bad Request
 Content-Type: application/json
 ```
@@ -226,7 +226,7 @@ Content-Type: application/json
 
 ### Request Field
 
-```swift
+```http
 PATCH /tasks/:id HTTP/1.1
 Host: camp-project-manager-4.herokuapp.com
 Content-Type: application/json
@@ -245,7 +245,7 @@ Content-Type: application/json
 
 > 수정(이동) 성공
 
-```swift
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 ```
@@ -276,7 +276,7 @@ Content-Type: application/json
 
 > 수정(이동) 실패
 
-```swift
+```http
 HTTP/1.1 400 Bad Request
 Content-Type: application/json
 ```
@@ -346,7 +346,7 @@ Content-Type: application/json
 
 > 존재하지 않는 id 요청
 
-```swift
+```http
 HTTP/1.1 404 Not Found
 Content-Type: application/json
 ```
@@ -377,7 +377,7 @@ Content-Type: application/json
 
 ### Request Field
 
-```swift
+```http
 DELETE /task/{id} HTTP/1.1
 Host: camp-project-manager-4.herokuapp.com
 Content-Type: application/json
@@ -389,13 +389,13 @@ Content-Type: application/json
 
 - *클라 요청에 따라 200번으로 변경 가능*
 
-```swift
+```http
 HTTP/1.1 204 No Content
 ```
 
 > 존재하지 않는 id 요청
 
-```swift
+```http
 HTTP/1.1 404 Not Found
 Content-Type: application/json
 ```
