@@ -372,13 +372,13 @@ Content-Type: application/json
 ### Request Path
 
 ```
-/task/{id}
+/task/:id
 ```
 
 ### Request Field
 
 ```http
-DELETE /task/{id} HTTP/1.1
+DELETE /task/:id HTTP/1.1
 Host: camp-project-manager-4.herokuapp.com
 Content-Type: application/json
 ```
